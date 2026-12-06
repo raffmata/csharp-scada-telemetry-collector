@@ -1,0 +1,54 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="440" viewBox="0 0 960 440">
+  <rect width="960" height="440" fill="#0f172a" rx="12"/>
+  <text x="40" y="48" fill="#f8fafc" font-family="Segoe UI, Arial, sans-serif" font-size="22" font-weight="700">Industrial SCADA &amp; Modbus Telemetry Collector (C# / .NET 8)</text>
+  <text x="40" y="74" fill="#94a3b8" font-family="Segoe UI, Arial, sans-serif" font-size="13">Linux &amp; Windows • Modbus RTU/TCP Codec • CRC-16 Integrity • Switch State &amp; Chatter Validation • PostgreSQL / MySQL Batching</text>
+
+  <!-- Step 1 -->
+  <rect x="40" y="120" width="195" height="125" rx="10" fill="#1e293b" stroke="#38bdf8" stroke-width="2"/>
+  <text x="137" y="152" text-anchor="middle" fill="#38bdf8" font-family="Segoe UI, Arial, sans-serif" font-size="14" font-weight="700">Field RTUs / IEDs</text>
+  <text x="137" y="176" text-anchor="middle" fill="#e2e8f0" font-family="Segoe UI, Arial, sans-serif" font-size="11">Breakers, Reclosers,</text>
+  <text x="137" y="194" text-anchor="middle" fill="#e2e8f0" font-family="Segoe UI, Arial, sans-serif" font-size="11">Disconnectors &amp; kV</text>
+  <text x="137" y="216" text-anchor="middle" fill="#94a3b8" font-family="Segoe UI, Arial, sans-serif" font-size="11">Modbus RTU / TCP Frames</text>
+
+  <line x1="235" y1="182" x2="275" y2="182" stroke="#38bdf8" stroke-width="2.5"/>
+  <polygon points="275,176 287,182 275,188" fill="#38bdf8"/>
+
+  <!-- Step 2 -->
+  <rect x="289" y="120" width="195" height="125" rx="10" fill="#1e293b" stroke="#818cf8" stroke-width="2"/>
+  <text x="386" y="152" text-anchor="middle" fill="#818cf8" font-family="Segoe UI, Arial, sans-serif" font-size="14" font-weight="700">ModbusFrameCodec</text>
+  <text x="386" y="176" text-anchor="middle" fill="#e2e8f0" font-family="Segoe UI, Arial, sans-serif" font-size="11">Read Holding Registers</text>
+  <text x="386" y="194" text-anchor="middle" fill="#94a3b8" font-family="Segoe UI, Arial, sans-serif" font-size="11">CRC-16/MODBUS Verify</text>
+  <text x="386" y="214" text-anchor="middle" fill="#94a3b8" font-family="Segoe UI, Arial, sans-serif" font-size="11">Rejects Corrupted Packets</text>
+
+  <line x1="484" y1="182" x2="524" y2="182" stroke="#818cf8" stroke-width="2.5"/>
+  <polygon points="524,176 536,182 524,188" fill="#818cf8"/>
+
+  <!-- Step 3 -->
+  <rect x="538" y="120" width="195" height="125" rx="10" fill="#1e293b" stroke="#34d399" stroke-width="2"/>
+  <text x="635" y="152" text-anchor="middle" fill="#34d399" font-family="Segoe UI, Arial, sans-serif" font-size="14" font-weight="700">StateChangeValidator</text>
+  <text x="635" y="176" text-anchor="middle" fill="#e2e8f0" font-family="Segoe UI, Arial, sans-serif" font-size="11">Invalid / Fault Detection</text>
+  <text x="635" y="194" text-anchor="middle" fill="#94a3b8" font-family="Segoe UI, Arial, sans-serif" font-size="11">Contact Chatter Suppression</text>
+  <text x="635" y="214" text-anchor="middle" fill="#94a3b8" font-family="Segoe UI, Arial, sans-serif" font-size="11">Analog Deadband Filtering</text>
+
+  <line x1="733" y1="182" x2="770" y2="182" stroke="#34d399" stroke-width="2.5"/>
+  <polygon points="770,176 782,182 770,188" fill="#34d399"/>
+
+  <!-- Step 4 -->
+  <rect x="784" y="120" width="140" height="125" rx="10" fill="#1e293b" stroke="#fbbf24" stroke-width="2"/>
+  <text x="854" y="152" text-anchor="middle" fill="#fbbf24" font-family="Segoe UI, Arial, sans-serif" font-size="14" font-weight="700">Batch Writer</text>
+  <text x="854" y="176" text-anchor="middle" fill="#e2e8f0" font-family="Segoe UI, Arial, sans-serif" font-size="11">Auto-Flush Batches</text>
+  <text x="854" y="196" text-anchor="middle" fill="#94a3b8" font-family="Segoe UI, Arial, sans-serif" font-size="11">PostgreSQL</text>
+  <text x="854" y="214" text-anchor="middle" fill="#94a3b8" font-family="Segoe UI, Arial, sans-serif" font-size="11">MySQL 8.0</text>
+
+  <!-- Alarm Callout -->
+  <rect x="538" y="285" width="386" height="65" rx="10" fill="#2a151c" stroke="#f43f5e" stroke-width="2"/>
+  <text x="731" y="313" text-anchor="middle" fill="#fda4af" font-family="Segoe UI, Arial, sans-serif" font-size="13" font-weight="700">Operational Alarm Hooks</text>
+  <text x="731" y="333" text-anchor="middle" fill="#ffe4e6" font-family="Segoe UI, Arial, sans-serif" font-size="11">Flags InvalidState &amp; ChatterSuppressed Quality Events</text>
+
+  <line x1="635" y1="245" x2="635" y2="275" stroke="#f43f5e" stroke-width="2" stroke-dasharray="5,4"/>
+  <polygon points="629,274 635,285 641,274" fill="#f43f5e"/>
+
+  <!-- Footer -->
+  <rect x="40" y="366" width="884" height="50" rx="8" fill="#111827" stroke="#334155"/>
+  <text x="58" y="395" fill="#cbd5e1" font-family="Segoe UI, Arial, sans-serif" font-size="12" font-weight="600">Author: Rafael Mata Almanza — Senior SCADA &amp; Backend Architect  |  C# .NET 8 • xUnit • Cross-Platform Linux &amp; Windows CI</text>
+</svg>
